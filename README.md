@@ -1,21 +1,20 @@
-# Audio Source Separation using Frequency Analysis and AI
+# Separating the voice from the music
 
-This project explores the challenge of **separating a specific sound source (voice or object sound) from an audio signal** using Python.  
-The approach combines both **mathematical frequency-domain analysis** and **machine learning techniques** to evaluate performance.
+Two ways of splitting a song into voice and instruments, side by side in a small desktop application:
 
-### Methodology
-1. **Frequency-based approach**  
-   - Applied mathematical transformations (e.g., Fourier Transform, spectrogram analysis) to isolate frequency bands.  
-   - Attempted to separate the target sound source from background noise using signal processing techniques.  
-   - The detailed mathematical reasoning and derivations are documented in a dedicated Google Doc.  
+1. **Signal processing**: a filter that keeps or removes frequencies on the spectrogram.
+2. **Deep learning**: a U-Net trained on 128 × 128 pieces of spectrogram (TensorFlow / Keras).
 
-2. **AI-based approach**  
-   - Collected and preprocessed audio data for supervised training.  
-   - Implemented and trained a neural network to perform source separation.  
-   - Compared the AI model’s results with the purely frequency-based method.  
+**Skills shown:** Python, Fourier transform, spectrograms, convolutional networks, team work.
 
-### Objectives
-- Understand the **strengths and limitations of classical frequency analysis** for audio source separation.  
-- Evaluate how **AI models can improve separation quality** compared to purely mathematical methods.  
-- Provide a comparative study between both approaches based on performance metrics (e.g., signal-to-noise ratio, accuracy, clarity).  
+| File | Content |
+|---|---|
+| `traitementFiltre.py` | Frequency filter |
+| `traitementApprentissage.py` | U-Net |
+| `unet_model_vocals.keras` | Trained model for the voice |
+| `affichage_spectrogramme.py` | Spectrogram display |
+| `Interface musique.py` | Application window |
+| `*.wav` | Sound examples |
 
+Team project of seven students at CY Tech, 2024-2025: Benjamin Lorion, Martin Pointeau, Rayane Seddiki, Nathan Wohl,
+Tobias Koniarz, Robin Khatib, Oscar Medrano.
